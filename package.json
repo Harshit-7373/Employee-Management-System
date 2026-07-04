@@ -1,0 +1,27 @@
+{
+  "name": "employee-management-system-fullstack",
+  "version": "1.0.0",
+  "description": "Employee Management System with React frontend and Node.js/Express/PostgreSQL backend",
+  "scripts": {
+    "client": "cd client && npm run dev",
+    "server": "cd server && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "seed": "cd server && npm run seed"
+  },
+  "keywords": [
+    "employee",
+    "management",
+    "react",
+    "express",
+    "postgresql"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "dependencies": {
+    "react-icons": "^5.7.0"
+  }
+}

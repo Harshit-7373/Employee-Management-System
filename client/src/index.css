@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/*{
+  color: black;
+}*/
+
+/*body{
+  background-color: black;
+}*/
+#tasklist::-webkit-scrollbar{
+    background-color: transparent;
+    height: 5px;
+}
+#tasklist::-webkit-scrollbar-thumb{
+  background-color: rgb(143, 143, 143);
+  border-radius: 50px;
+}
+
+
+/* Custom selection color */
+::selection {
+  background-color: rgba(16, 185, 129, 0.3);
+  color: white;
+}
+
+/* Custom Scrollbar for document containers */
+.document-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.document-scroll::-webkit-scrollbar-track {
+  background: #1c1c1c;
+  border-radius: 10px;
+}
+
+.document-scroll::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 10px;
+}
+
+.document-scroll::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
