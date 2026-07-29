@@ -110,7 +110,7 @@ const EmployeeDocuments = ({ employeeId }) => {
       pending: {
         bg: 'bg-yellow-500/20',
         border: 'border-yellow-500',
-        text: 'text-yellow-400',
+        text: 'text-yellow-500',
         label: 'Pending'
       },
       accepted: {

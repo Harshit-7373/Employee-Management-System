@@ -15,12 +15,12 @@ const AdminDashboard = (props) => {
     }
 
     return (
-        <div className='min-h-screen w-full bg-[#0f0f0f]'>
+        <div className='min-h-screen w-full bg-slate-50'>
             <div className='p-7 overflow-y-auto'>
                 <Header changeUser={props.changeUser} />
 
                 {/* Tab Navigation */}
-                <div className='flex gap-2 mb-6 bg-[#1c1c1c] p-2 rounded-xl border border-gray-800 w-fit'>
+                <div className='flex gap-2 mb-6 mt-2 bg-slate-50 p-2  w-fit'>
                     <button
                         onClick={() => setActiveTab('tasks')}
                         className={`px-6 py-3 rounded-lg font-semibold  flex items-center gap-2 ${

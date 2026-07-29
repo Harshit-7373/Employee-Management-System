@@ -179,7 +179,6 @@ const LandingPage = ({ onLogin, onSignup }) => {
               monitoring employee progress and sharing important company
               documents.
             </p>
-
             <ul className="mt-8 space-y-4 text-gray-700">
               <li>✔ Create Tasks</li>
 
@@ -318,3 +317,4 @@ const FeatureCard = ({ icon, title, desc }) => (
 );
 
 export default LandingPage;
+

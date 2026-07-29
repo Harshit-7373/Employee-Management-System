@@ -24,7 +24,7 @@ const EmployeeDashboard = (props) => {
   }
 
   return (
-    <div className='min-h-screen bg-[#0f0f0f] p-6 md:p-10'>
+    <div className='min-h-screen bg-slate-900 p-6 md:p-10'>
       <Header changeUser={props.changeUser} data={employeeData} />
       <TaskListNumbers data={employeeData} />
       <TaskList data={employeeData} onTaskUpdate={refreshEmployeeData} />

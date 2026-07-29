@@ -60,7 +60,7 @@ const CreateTask = () => {
     }
 
     return (
-        <div className='bg-[#1a1a1a] rounded-2xl border border-gray-800/50 shadow-xl overflow-hidden'>
+        <div className='bg-slate-50 rounded-2xl border border-gray-800/50 shadow-xl overflow-hidden'>
             {/* Header */}
             <div className='bg-gradient-to-r from-emerald-500/10 to-emerald-600/10 border-b border-gray-800/50 p-6'>
                 <div className='flex items-center gap-3'>
@@ -70,8 +70,8 @@ const CreateTask = () => {
                         </svg>
                     </div>
                     <div>
-                        <h2 className='text-2xl font-bold text-white'>Create New Task</h2>
-                        <p className='text-gray-400 text-sm'>Assign a new task to your team members</p>
+                        <h2 className='text-2xl font-bold text-black'>Create New Task</h2>
+                        <p className='text-gray-800 text-sm'>Assign a new task to your team members</p>
                     </div>
                 </div>
             </div>
@@ -83,7 +83,7 @@ const CreateTask = () => {
                     <div className='space-y-5'>
                         {/* Task Title */}
                         <div>
-                            <label className='block text-sm font-semibold text-gray-300 mb-2 flex items-center gap-2'>
+                            <label className='block text-sm font-semibold text-black mb-2 flex items-center gap-2'>
                                 <svg className='w-4 h-4 text-emerald-500' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
                                     <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z' />
                                 </svg>
@@ -93,7 +93,7 @@ const CreateTask = () => {
                                 value={taskTitle}
                                 onChange={(e) => setTaskTitle(e.target.value)}
                                 required
-                                className='w-full py-3 px-4 bg-[#0f0f0f] border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-white placeholder:text-gray-500'
+                                className='w-full py-3 px-4 bg- border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-black placeholder:text-black'
                                 type="text"
                                 placeholder='e.g., Design landing page mockup'
                             />
@@ -101,7 +101,7 @@ const CreateTask = () => {
 
                         {/* Due Date */}
                         <div>
-                            <label className='block text-sm font-semibold text-gray-300 mb-2 flex items-center gap-2'>
+                            <label className='block text-sm font-semibold text-black mb-2 flex items-center gap-2'>
                                 <svg className='w-4 h-4 text-emerald-500' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
                                     <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z' />
                                 </svg>
@@ -111,14 +111,14 @@ const CreateTask = () => {
                                 value={taskDate}
                                 onChange={(e) => setTaskDate(e.target.value)}
                                 required
-                                className='w-full py-3 px-4 bg-[#0f0f0f] border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-white'
+                                className='w-full py-3 px-4  border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-black'
                                 type="date"
                             />
                         </div>
 
                         {/* Assign To */}
                         <div>
-                            <label className='block text-sm font-semibold text-gray-300 mb-2 flex items-center gap-2'>
+                            <label className='block text-sm font-semibold text-black mb-2 flex items-center gap-2'>
                                 <svg className='w-4 h-4 text-emerald-500' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
                                     <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z' />
                                 </svg>
@@ -128,7 +128,7 @@ const CreateTask = () => {
                                 value={asignTo}
                                 onChange={(e) => setAsignTo(e.target.value)}
                                 required
-                                className='w-full py-3 px-4 bg-[#0f0f0f] border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-white placeholder:text-gray-500'
+                                className='w-full py-3 px-4  border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-black placeholder:text-black'
                                 type="text"
                                 placeholder='Employee first name'
                             />
@@ -136,7 +136,7 @@ const CreateTask = () => {
 
                         {/* Category */}
                         <div>
-                            <label className='block text-sm font-semibold text-gray-300 mb-2 flex items-center gap-2'>
+                            <label className='block text-sm font-semibold text-black mb-2 flex items-center gap-2'>
                                 <svg className='w-4 h-4 text-emerald-500' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
                                     <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z' />
                                 </svg>
@@ -146,7 +146,7 @@ const CreateTask = () => {
                                 value={category}
                                 onChange={(e) => setCategory(e.target.value)}
                                 required
-                                className='w-full py-3 px-4 bg-[#0f0f0f] border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-white placeholder:text-gray-500'
+                                className='w-full py-3 px-4  border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-black placeholder:text-black'
                                 type="text"
                                 placeholder='e.g., Design, Development, Testing'
                             />
@@ -157,7 +157,7 @@ const CreateTask = () => {
                     <div className='space-y-5'>
                         {/* Description */}
                         <div className='h-full flex flex-col'>
-                            <label className='block text-sm font-semibold text-gray-300 mb-2 flex items-center gap-2'>
+                            <label className='block text-sm font-semibold text-black mb-2 flex items-center gap-2'>
                                 <svg className='w-4 h-4 text-emerald-500' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
                                     <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M4 6h16M4 12h16m-7 6h7' />
                                 </svg>
@@ -167,7 +167,7 @@ const CreateTask = () => {
                                 value={taskDescription}
                                 onChange={(e) => setTaskDescription(e.target.value)}
                                 required
-                                className='flex-1 w-full min-h-[280px] py-3 px-4 bg-[#0f0f0f] border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-white placeholder:text-gray-500 resize-none'
+                                className='flex-1 w-full min-h-[280px] py-3 px-4  border border-gray-700 rounded-xl outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20  text-black placeholder:text-gray-500 resize-none'
                                 placeholder='Describe the task in detail... Include requirements, deliverables, and any important notes.'
                             ></textarea>
                         </div>
